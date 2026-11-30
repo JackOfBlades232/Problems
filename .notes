@@ -1,0 +1,63 @@
+v P1
+    v C1 -- role
+    v C2 -- start
+    v C3 -- growth
+    v C4 -- dnc
+    v C5 -- prob
+
+v P2
+    v C6 -- heapsort
+    v C7 -- qsort
+    V C8 -- linsort
+    v C9 -- order
+
+v P3
+    v C10 -- elem
+    v C11 -- hashtable
+    v C12 -- bst
+    v C13 -- rbtree
+    V C14 -- augmented
+
+v P4
+    v C15 -- DP
+    v C16 -- greedy
+    v C17 -- amort
+
+* P5
+    v C18 -- btrees
+    * C19 -- fib
+        * 19.1 theo
+        * 19.1 tasks
+        * 19.2 theo
+        * 19.2 tasks
+        * 19.3 theo
+        * 19.3 tasks
+        * 19.4 theo
+        * 19.4 tasks
+        * Problems
+    * C20 -- vanemdeboas
+    * C21 -- disjoint
+
+* P6
+    * C22 -- graph
+    * C23 -- spant
+    * C24 -- shortest
+    * C25 -- allshortest
+    * C26 -- maxflow
+
+* P7
+    * C27 -- mt
+    * C28 -- matrix
+    * C29 -- linear
+    * C30 -- fft
+    * C31 -- number
+    * C32 -- strings
+    * C33 -- compgeo
+    * C34 -- np
+    * C35 -- approx
+
+v Appendix
+    v A -- summ
+    v B -- sets
+    v C -- prob
+    v D -- matrix
