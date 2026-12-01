@@ -27,8 +27,8 @@ v P4
     v C18 -- btrees
     * C19 -- fib
         v 19.1 theo
-        * 19.2 theo
-        * 19.2 tasks
+        v 19.2 theo
+        v 19.2 tasks
         * 19.3 theo
         * 19.3 tasks
         * 19.4 theo
